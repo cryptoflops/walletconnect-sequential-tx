@@ -1,6 +1,6 @@
 {
   "name": "@cryptoflops/walletconnect-sequential-tx",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A TypeScript library for managing sequential blockchain transactions with WalletConnect/Reown integration",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
